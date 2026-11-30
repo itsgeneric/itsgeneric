@@ -12,11 +12,11 @@ I build retrieval and reasoning systems for large language models, and I'm inter
 
 | Repository | What it is |
 |---|---|
-| [Classical-RAG-for-Semantic-Search…](https://github.com/itsgeneric/Classical-RAG-for-Semantic-Search-and-Quantum-Modules-for-Research-Evaluation) | Code for *Classical RAG for Semantic Search and Quantum Modules for Research Evaluation* (IEEE conference, 2025). It compares vector RAG, knowledge-graph RAG and a plain LLM over 30,000+ documents. |
+| [Classical-RAG-for-Semantic-Search…](https://github.com/itsgeneric/Classical-RAG-for-Semantic-Search-and-Quantum-Modules-for-Research-Evaluation) | Code for *Classical RAG for Semantic Search and Quantum Modules for Research Evaluation* (IEEE IITCEE 2026). It compares vector RAG, knowledge-graph RAG and a plain LLM over 30,000+ documents. |
 | [Hybrid-Quantum-Classical-RAG](https://github.com/itsgeneric/Hybrid-Quantum-Classical-RAG) | Experiments for QRAG: DisCoCat-style quantum circuits on IBM's 156-qubit `ibm_fez`, for syntactic ambiguity that dense retrievers collapse. |
 | [BLRMap_Prototype](https://github.com/itsgeneric/BLRMap_Prototype) | Two-wheeler-aware routing for Bengaluru: turn-aware A* over an OpenStreetMap graph, with a FastAPI and Next.js app. |
 | [Ethical-RAG-Scrapers](https://github.com/itsgeneric/Ethical-RAG-Scrapers) | `robots.txt`-compliant scrapers and the CSV corpora behind the RAG experiments. |
-| [discordphotobot](https://github.com/itsgeneric/discordphotobot) | Face detection and DBSCAN identity clustering in a Discord bot (*Face Recognition Models for Social Media*, IEEE conference). |
+| [discordphotobot](https://github.com/itsgeneric/discordphotobot) | Face detection and DBSCAN identity clustering in a Discord bot (*Face Recognition Models for Social Media*, IEEE CSITSS 2025). |
 
 #### Other projects
 
