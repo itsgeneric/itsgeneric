@@ -2,7 +2,7 @@
 
 I build retrieval and reasoning systems for large language models, and I'm interested in **structure-aware information retrieval**: knowledge-graph RAG, reliable LLM reasoning, multi-agent systems, and hybrid quantum–classical NLP.
 
-- Software Developer at **Siemens Healthineers** (2026 – present)
+- Graduate Engineer Trainee at **Siemens Healthineers** (Technical Intern, Jan – Jul 2026)
 - Previously AI/ML Engineer (intern) at **Kreat Innovations**, now part of Rootents. I built a cross-domain knowledge graph and multi-agent (LangGraph) pipelines for an R&D intelligence platform.
 - B.E. with Honours in Computer Science and Engineering, BNM Institute of Technology, Bengaluru (2026)
 
