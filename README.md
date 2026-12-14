@@ -24,7 +24,7 @@ I build retrieval and reasoning systems for large language models, and I'm inter
 |---|---|
 | [Classical-RAG-for-Semantic-Search…](https://github.com/itsgeneric/Classical-RAG-for-Semantic-Search-and-Quantum-Modules-for-Research-Evaluation) | Code for *Classical RAG for Semantic Search and Quantum Modules for Research Evaluation* (IEEE IITCEE 2026). It compares vector RAG, knowledge-graph RAG and a plain LLM over 30,000+ documents. |
 | [Hybrid-Quantum-Classical-RAG](https://github.com/itsgeneric/Hybrid-Quantum-Classical-RAG) | QRAG experiments: DisCoCat-style circuits run on IBM's 156-qubit `ibm_fez`. Audited in Dec 2026; only measured results are kept ([WITHDRAWN.md](https://github.com/itsgeneric/Hybrid-Quantum-Classical-RAG/blob/qrag/WITHDRAWN.md)). |
-| [BLRMap_Prototype](https://github.com/itsgeneric/BLRMap_Prototype) | Two-wheeler-aware routing for Bengaluru: turn-aware A* over an OpenStreetMap graph, with a FastAPI and Next.js app. |
+| [BLRMap_Prototype](https://github.com/itsgeneric/BLRMap_Prototype) | Two-wheeler-aware routing for Bengaluru: turn-aware A* over an OpenStreetMap graph, with a FastAPI back end and an Android navigation app ([v2.1.0](https://github.com/itsgeneric/BLRMap_Prototype/releases/latest), the first public release: turn-by-turn voice guidance, background navigation, picture-in-picture, hazard reports). |
 | [Ethical-RAG-Scrapers](https://github.com/itsgeneric/Ethical-RAG-Scrapers) | `robots.txt`-compliant scrapers and the CSV corpora behind the RAG experiments. |
 | [discordphotobot](https://github.com/itsgeneric/discordphotobot) | Face detection and DBSCAN identity clustering in a Discord bot (*Face Recognition Models for Social Media*, IEEE CSITSS 2025). |
 
